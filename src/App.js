@@ -3,13 +3,14 @@ import './App.css';
 import Info from "./components/Info";
 
 function App() {
-  const info = {
+  // setInfo never used, but this way, we can adjust the state of info
+  const [info, setInfo] = useState({
     course: "Fullstack Development - I",
     student_num: "101510305",
     name: "Matthew Macalalad",
     school: "George Brown College",
     city: "Toronto"
-  }
+  })
 
   return (
     <div className="App">
