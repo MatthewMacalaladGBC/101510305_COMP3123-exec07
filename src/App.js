@@ -1,23 +1,22 @@
 import logo from './logo.svg';
 import './App.css';
+import Info from "./components/Info";
 
 function App() {
+  const info = {
+    course: "Fullstack Development - I",
+    student_num: "101510305",
+    name: "Matthew Macalalad",
+    school: "George Brown College",
+    city: "Toronto"
+  }
+
   return (
     <div className="App">
-      <header className="App-header">
+      <div className="Outline">
         <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+        <Info info={info} />
+      </div>
     </div>
   );
 }

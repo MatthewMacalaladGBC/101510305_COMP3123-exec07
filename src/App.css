@@ -1,5 +1,14 @@
 .App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   text-align: center;
+  height: 100vh;
+}
+
+.Outline {
+  padding: 30px 80px;
+  box-shadow: 0 0 10px 8px rgb(132, 228, 255)
 }
 
 .App-logo {
