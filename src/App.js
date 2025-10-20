@@ -1,6 +1,7 @@
 import logo from './logo.svg';
 import './App.css';
 import Info from "./components/Info";
+import { useState } from "react"; 
 
 function App() {
   // setInfo never used, but this way, we can adjust the state of info
